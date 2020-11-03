@@ -1,6 +1,8 @@
 
 # Frontend
 ## '/' Home Page
+Feed
+- Followed Users (expandable with links and 5 recent activity)
 
 Recent Activity
 - Games
