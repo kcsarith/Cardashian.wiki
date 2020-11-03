@@ -11,9 +11,16 @@ Recent Activity
 Site news
 - Changes
 - Important news
-## '/games' Games
+## '/games'
+Games
 
-## '/user/:userId'
+## '/my-profile' (protected)
+User must be logged in to view this page.
+
+Displays friends, liked cards, wall to add comments.
+
+## '/user/:userName'
+
 ## Hashed Location
 
 # Backend
