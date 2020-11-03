@@ -1,7 +1,7 @@
 # Frontend
 ## '/' Home Page
-* Recent Activity
-** Games
+- Recent Activity
+-- Games
 ** Cards
 * Site news
 
