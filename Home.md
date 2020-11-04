@@ -13,3 +13,5 @@ breadcrumbs
 
 categorize with tags (taxonomy)
 
+online status (can appear offline but is actually signed in)
+
